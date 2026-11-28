@@ -1,5 +1,5 @@
 import type { IncomingMessage, ServerResponse } from 'node:http'
-import { githubResponse } from '../src/services/github'
+import { githubResponse } from '../src/services/github.js'
 
 export default async function handler(request: IncomingMessage, response: ServerResponse) {
   if (request.method !== 'GET') {

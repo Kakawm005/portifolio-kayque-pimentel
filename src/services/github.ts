@@ -1,5 +1,5 @@
-import { profile } from '../data/profile'
-import type { ContributionDay, GitHubActivity } from '../types'
+import { profile } from '../data/profile.js'
+import type { ContributionDay, GitHubActivity } from '../types/index.js'
 
 const api = 'https://api.github.com'
 const github = 'https://github.com'
